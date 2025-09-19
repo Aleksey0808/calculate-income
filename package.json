@@ -1,0 +1,48 @@
+{
+  "name": "calculate-income",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "^2.1.1",
+    "@react-native-picker/picker": "^2.11.0",
+    "@react-navigation/bottom-tabs": "^7.2.0",
+    "@react-navigation/native": "^7.0.14",
+    "@react-navigation/stack": "^7.1.1",
+    "@types/react": "^18.3.18",
+    "axios": "^1.7.9",
+    "expo": "~52.0.36",
+    "expo-build-properties": "^0.13.2",
+    "expo-screen-orientation": "^8.0.4",
+    "expo-status-bar": "~2.0.1",
+    "expo-tracking-transparency": "^5.1.1",
+    "expo-updates": "^0.26.19",
+    "onesignal-expo-plugin": "^2.0.3",
+    "react": "18.3.1",
+    "react-native": "0.76.7",
+    "react-native-appsflyer": "^6.15.3",
+    "react-native-date-picker": "^5.0.10",
+    "react-native-gesture-handler": "^2.24.0",
+    "react-native-linear-gradient": "^2.8.3",
+    "react-native-onesignal": "^5.2.8",
+    "react-native-play-install-referrer": "^1.1.8",
+    "react-native-progress": "^5.0.1",
+    "react-native-reanimated": "^3.16.7",
+    "react-native-safe-area-context": "^5.2.0",
+    "react-native-screens": "^4.8.0",
+    "react-native-svg": "^15.11.1",
+    "react-native-vector-icons": "^10.2.0",
+    "react-native-webview": "^13.13.2",
+    "regenerator-runtime": "^0.14.1",
+    "typescript": "^5.7.3"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0"
+  },
+  "private": true
+}
